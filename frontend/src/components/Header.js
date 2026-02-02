@@ -89,14 +89,14 @@ export const Header = () => {
               </span>
             </button>
 
-            {/* Call Now Button */}
-            <a href="tel:+917325008880" className="hidden sm:block">
+            {/* Call Now Button - visible on all screens */}
+            <a href="tel:+917325008880">
               <Button 
                 className="bg-primary hover:bg-primary/90 text-white gap-2 btn-shine"
                 data-testid="header-call-btn"
               >
                 <Phone className="w-4 h-4" />
-                {t('callNow')}
+                <span className="hidden sm:inline">{t('callNow')}</span>
               </Button>
             </a>
 
